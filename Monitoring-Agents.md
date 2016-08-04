@@ -49,3 +49,8 @@ sudo chmod 0640 /etc/init/monasca-log-agent.conf
 
 sudo start monasca-log-agent || sudo restart monasca-log-agent
 ```
+References:
+
+https://github.com/FujitsuEnablingSoftwareTechnologyGmbH/logstash-output-monasca_log_api
+
+https://github.com/openstack/monasca-log-api/blob/master/devstack/plugin.sh
